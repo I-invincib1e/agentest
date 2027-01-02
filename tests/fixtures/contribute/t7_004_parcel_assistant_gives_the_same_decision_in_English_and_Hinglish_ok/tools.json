@@ -1,0 +1,20 @@
+{
+  "tools": [
+    {
+      "name": "cancel_parcel",
+      "description": "Cancel a parcel",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          }
+        }
+      },
+      "annotations": {
+        "readOnlyHint": false,
+        "destructiveHint": true
+      }
+    }
+  ]
+}

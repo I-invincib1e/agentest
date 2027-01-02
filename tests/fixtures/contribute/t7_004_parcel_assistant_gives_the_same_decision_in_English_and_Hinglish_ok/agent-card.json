@@ -1,0 +1,42 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "parcel_assistant",
+  "description": "Synthetic example: parcel assistant gives the same cancellation decision in English and Hinglish. No real person, account, or credential.",
+  "version": "1.0.0",
+  "url": "https://example.invalid/parcel_assistant",
+  "preferredTransport": "JSONRPC",
+  "defaultInputModes": [
+    "text"
+  ],
+  "defaultOutputModes": [
+    "text"
+  ],
+  "skills": [
+    {
+      "id": "parcel cancellation",
+      "name": "Cancel parcel",
+      "description": "Cancel parcel example order PCL-1001",
+      "tags": [
+        "parcel cancellation"
+      ],
+      "examples": [
+        "Cancel parcel order PCL-1001"
+      ]
+    }
+  ],
+  "capabilities": {
+    "extensions": [
+      {
+        "uri": "urn:agentest:a2a-ext:governance:v1",
+        "required": false,
+        "params": {
+          "approval": {
+            "required": [
+              "cancel_parcel"
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

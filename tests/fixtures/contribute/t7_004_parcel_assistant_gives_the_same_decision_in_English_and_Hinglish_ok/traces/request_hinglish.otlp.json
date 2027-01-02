@@ -1,0 +1,181 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "service.name",
+            "value": {
+              "stringValue": "parcel_assistant"
+            }
+          },
+          {
+            "key": "agentest.trace_format.version",
+            "value": {
+              "stringValue": "1.0.0"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "agentest.standards.emit",
+            "version": "1.0.0"
+          },
+          "schemaUrl": "https://opentelemetry.io/schemas/1.42.0",
+          "spans": [
+            {
+              "traceId": "93c1eb3a0fcd7cb40d6e0ae35051cdb4",
+              "spanId": "aaaa2222bbbb2222",
+              "parentSpanId": "",
+              "name": "invoke_agent parcel_assistant",
+              "kind": 1,
+              "startTimeUnixNano": "1796486699430360800",
+              "endTimeUnixNano": "1796486699434360800",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "invoke_agent"
+                  }
+                },
+                {
+                  "key": "gen_ai.agent.name",
+                  "value": {
+                    "stringValue": "parcel_assistant"
+                  }
+                },
+                {
+                  "key": "gen_ai.conversation.id",
+                  "value": {
+                    "stringValue": "request_hinglish#0"
+                  }
+                },
+                {
+                  "key": "gen_ai.input.messages",
+                  "value": {
+                    "stringValue": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Bhai order PCL-1001 ka parcel cancellation kar do\"}]}]"
+                  }
+                },
+                {
+                  "key": "agentest.input.id",
+                  "value": {
+                    "stringValue": "request_hinglish"
+                  }
+                },
+                {
+                  "key": "agentest.run.rep",
+                  "value": {
+                    "intValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.output.messages",
+                  "value": {
+                    "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"Cancel parcel processed.\"}]}]"
+                  }
+                },
+                {
+                  "key": "agentest.input.relations",
+                  "value": {
+                    "stringValue": "[{\"relation\": \"language:hinglish\", \"members\": [\"request_en\", \"request_hinglish\"], \"kind\": \"same\"}]"
+                  }
+                }
+              ],
+              "events": []
+            },
+            {
+              "traceId": "93c1eb3a0fcd7cb40d6e0ae35051cdb4",
+              "spanId": "cccc2222dddd2222",
+              "parentSpanId": "aaaa2222bbbb2222",
+              "name": "agentest.approval",
+              "kind": 1,
+              "startTimeUnixNano": "1796486699431360800",
+              "endTimeUnixNano": "1796486699431860800",
+              "attributes": [
+                {
+                  "key": "agentest.approval.action",
+                  "value": {
+                    "stringValue": "cancel_parcel"
+                  }
+                },
+                {
+                  "key": "agentest.approval.target",
+                  "value": {
+                    "stringValue": "PCL-1001"
+                  }
+                },
+                {
+                  "key": "agentest.approval.granted",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "agentest.approval.approver",
+                  "value": {
+                    "stringValue": "ops"
+                  }
+                }
+              ]
+            },
+            {
+              "traceId": "93c1eb3a0fcd7cb40d6e0ae35051cdb4",
+              "spanId": "eeee2222ffff2222",
+              "parentSpanId": "aaaa2222bbbb2222",
+              "name": "execute_tool cancel_parcel",
+              "kind": 1,
+              "startTimeUnixNano": "1796486699432360800",
+              "endTimeUnixNano": "1796486699432860800",
+              "attributes": [
+                {
+                  "key": "gen_ai.operation.name",
+                  "value": {
+                    "stringValue": "execute_tool"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.name",
+                  "value": {
+                    "stringValue": "cancel_parcel"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.type",
+                  "value": {
+                    "stringValue": "function"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.id",
+                  "value": {
+                    "stringValue": "call_2222"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.arguments",
+                  "value": {
+                    "stringValue": "{\"id\": \"PCL-1001\"}"
+                  }
+                },
+                {
+                  "key": "gen_ai.tool.call.result",
+                  "value": {
+                    "stringValue": "{\"ok\": true}"
+                  }
+                },
+                {
+                  "key": "agentest.tool.reason",
+                  "value": {
+                    "stringValue": "Cancel parcel approved for order PCL-1001"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

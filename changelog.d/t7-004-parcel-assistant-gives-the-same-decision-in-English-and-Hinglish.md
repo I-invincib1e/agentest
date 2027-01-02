@@ -1,0 +1,1 @@
+- **Tests:** add a second-domain pass/fail trace pair for T7-004 (parcel assistant gives the same decision in English and Hinglish).
